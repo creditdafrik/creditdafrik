@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREDIT D’AFRIK ET D’INVESTISSEMENT – Accueil</title>
+<style>
+/* --- RESET ET BASE --- */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: white;
+    border-bottom: 2px solid #ddd;
+}
+
+header img {
+    width: 80px;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #1D3557;
+}
+
+.slogan {
+    text-align: right;
+    font-weight: bold;
+    color: #2a9d8f;
+    font-size: 16px;
+}
+
+/* --- MENU HORIZONTAL --- */
+nav {
+    background-color: #1D3557;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #457B9D;
+    border-radius: 4px;
+}
+
+/* --- DROPDOWN --- */
+nav ul li ul {
+    display: none;
+    position: absolute;
+    top: 42px;
+    left: 0;
+    background: #457B9D;
+    min-width: 200px;
+    padding: 10px 0;
+    border-radius: 6px;
+    z-index: 100;
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li a {
+    background: #2ecc71;
+    margin: 4px 10px;
+    border-radius: 4px;
+}
+
+nav ul li ul li a:hover {
+    background: #27ae60;
+}
+
+/* --- BANNIERE --- */
+.banner {
+    width: 100%;
+    height: 300px;
+    background-image: url('images/banner1.jpg');
+    background-size: cover;
+    background-position: center;
+    animation: rotateBanner 12s infinite;
+}
+
+@keyframes rotateBanner {
+    0% { background-image: url('images/banner1.jpg'); }
+    33% { background-image: url('images/banner2.jpg'); }
+    66% { background-image: url('images/banner3.jpg'); }
+    100% { background-image: url('images/banner1.jpg'); }
+}
+
+/* --- SERVICES --- */
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 30px 10px;
+}
+
+.services-box {
+    text-align: center;
+    margin: 15px;
+}
+
+.services-box img {
+    width: 250px;
+    height: 160px;
+    border-radius: 5px;
+}
+
+.btn-green {
+    margin-top: 10px;
+    background: #2ecc71;
+    padding: 10px;
+    display: block;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* --- TITRES --- */
+h1 {
+    text-align: center;
+    color: #1D3557;
+    margin-top: 40px;
+}
+
+p {
+    width: 90%;
+    margin: 15px auto;
+    text-align: justify;
+}
+
+/* --- TABLEAUX --- */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #555;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+}
+
+th {
+    background: #2a9d8f;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #1D3557;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #2ecc71;
+    text-decoration: none;
+}
+
+/* --- RESPONSIVE --- */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .services-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-zone">
+        <img src="images/logo.png" alt="Logo">
+        <h2>CREDIT D’AFRIK ET D’INVESTISSEMENT</h2>
+    </div>
+    <div class="slogan">Votre solution fiable de crédit et d'investissement</div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">NOUS CONNAITRE</a>
+            <ul>
+                <li><a href="#identite">NOTRE IDENTITÉ</a></li>
+                <li><a href="#equipe">NOTRE ÉQUIPE DIRIGEANTE</a></li>
+                <li><a href="#performances">NOS PERFORMANCES</a></li>
+            </ul>
+        </li>
+        <li><a href="#">NOS SERVICES</a>
+            <ul>
+                <li><a href="services.html#pme">CRÉDIT PME</a></li>
+                <li><a href="services.html#particulier">CRÉDIT PARTICULIER</a></li>
+                <li><a href="services.html#cooperative">CRÉDIT COOPÉRATIVE</a></li>
+                <li><a href="services.html#investir">INVESTIR AVEC NOUS</a></li>
+            </ul>
+        </li>
+        <li><a href="contact.html">NOUS CONTACTER</a></li>
+    </ul>
+</nav>
+
+<div class="banner"></div>
+
+<div class="services-grid">
+    <div class="services-box">
+        <img src="images/pme.png">
+        <a class="btn-green" href="services.html#pme">PME</a>
+    </div>
+    <div class="services-box">
+        <img src="images/pat.png">
+        <a class="btn-green" href="services.html#particulier">CRÉDIT PARTICULIER</a>
+    </div>
+    <div class="services-box">
+        <img src="images/agri.png">
+        <a class="btn-green" href="services.html#cooperative">CRÉDIT COOPÉRATIVE</a>
+    </div>
+    <div class="services-box">
+        <img src="images/cap4.png">
+        <a class="btn-green" href="services.html#investir">INVESTIR CHEZ NOUS</a>
+    </div>
+</div>
+
+<h1 id="identite">NOTRE IDENTITÉ</h1>
+<p>CREDIT D’AFRIK ET D’INVESTISSEMENT est une institution financière dédiée à offrir des solutions de financement sûres et adaptées aux particuliers, PME et coopératives en Afrique.</p>
+
+<h1 id="equipe">NOTRE ÉQUIPE DIRIGEANTE</h1>
+<div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+    <div>
+        <img src="images/dr.png" width="180" height="180">
+        <p>Jean K. — Directeur Général</p>
+    </div>
+    <div>
+        <img src="images/dre.png" width="180" height="180">
+        <p>Marie A. — Directrice Financière</p>
+    </div>
+    <div>
+        <img src="images/dr2.png" width="180" height="180">
+        <p>Albert M. — Responsable des Opérations</p>
+    </div>
+</div>
+
+<h1 id="performances">NOS PERFORMANCES</h1>
+<p>Grâce à notre expertise, nous avons pu financer des milliers de clients et contribuer au développement économique.</p>
+<table>
+<tr><th>Année</th><th>Clients financés</th><th>Montants alloués</th><th>Satisfaction</th></tr>
+<tr><td>2022</td><td>1 200</td><td>450M FCFA</td><td>92%</td></tr>
+<tr><td>2023</td><td>1 850</td><td>670M FCFA</td><td>95%</td></tr>
+</table>
+
+<footer>
+Siège : Douala Bonapriso – WhatsApp : 672 717 004 – Email : creditdafrik@hotmail.com  
+<br>
+<a href="services.html">Nos services</a> | <a href="contact.html">Nous contacter</a>
+</footer>
+
+</body>
+</html>

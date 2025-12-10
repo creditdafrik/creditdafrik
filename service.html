@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CREDIT D’AFRIK ET D’INVESTISSEMENT – Services</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #d4f1d4; /* vert clair */
+        }
+        header {
+            background: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ddd;
+        }
+        .logo-zone {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-zone img {
+            width: 80px;
+        }
+        .slogan {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2a9d8f;
+        }
+        nav {
+            background-color: #1D3557;
+            width: 100%;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            position: relative;
+        }
+        nav ul li > a {
+            display: block;
+            padding: 12px 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li:hover > a {
+            background-color: #457B9D;
+        }
+        nav ul li .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 45px;
+            left: 0;
+            background-color: #457B9D;
+            min-width: 200px;
+            border-radius: 6px;
+            z-index: 100;
+            padding: 10px 0;
+        }
+        nav ul li:hover .dropdown-menu {
+            display: block;
+        }
+        .dropdown-menu li a {
+            display: block;
+            padding: 10px 15px;
+            color: white;
+            background: #2ecc71;
+            margin: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .dropdown-menu li a:hover {
+            background: #27ae60;
+        }
+        h1 {
+            text-align: center;
+            color: #1D3557;
+            margin-top: 40px;
+        }
+        h2 {
+            text-align: center;
+            color: #1D3557;
+            margin-top: 20px;
+        }
+        p {
+            width: 90%;
+            margin: 10px auto 30px auto;
+            text-align: justify;
+            font-size: 16px;
+        }
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            font-size: 16px;
+        }
+        table, th, td {
+            border: 1px solid #555;
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+        .btn-action, .btn-green {
+            background:#2ecc71;
+            color:white;
+            padding:12px 20px;
+            border-radius:6px;
+            text-decoration:none;
+            font-weight:bold;
+            font-size:16px;
+            display:inline-block;
+            cursor:pointer;
+            margin: 5px 0;
+        }
+        .btn-action:hover, .btn-green:hover {
+            background:#27ae60;
+        }
+        .stimulateur {
+            width: 90%;
+            margin: 20px auto;
+            padding: 15px;
+            background: #ffffffcc;
+            border-radius: 10px;
+        }
+        footer {
+            background: #1D3557;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #2ecc71;
+            text-decoration: none;
+        }
+        @media screen and (max-width: 768px){
+            nav ul { flex-direction: column; }
+            .services-box img { width: 100%; height: auto; }
+            p, table { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo-zone">
+        <img src="images/logo.png" alt="Logo">
+        <h2>CREDIT D’AFRIK ET D’INVESTISSEMENT</h2>
+    </div>
+    <div class="slogan">Votre solution fiable de crédit et d'investissement</div>
+</header>
+
+<!-- MENU LINÉAIRE -->
+<nav>
+    <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li>
+            <a href="#">NOUS CONNAITRE</a>
+            <ul class="dropdown-menu">
+                <li><a href="index.html#identite">NOTRE IDENTITÉ</a></li>
+                <li><a href="index.html#equipe">NOTRE ÉQUIPE DIRIGEANTE</a></li>
+                <li><a href="index.html#performances">NOS PERFORMANCES</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">NOS SERVICES</a>
+        </li>
+        <li><a href="contact.html">NOUS CONTACTER</a></li>
+    </ul>
+</nav>
+
+<!-- BANNIÈRE -->
+<div style="width:100%; height:300px; background:url('images/banner_services.jpg') center/cover no-repeat;"></div>
+
+<!-- CREDIT PME -->
+<h1>CREDIT PME</h1>
+<p>Le crédit PME permet aux petites et moyennes entreprises de bénéficier de financements adaptés à leurs besoins pour développer leurs activités.</p>
+<h2>Relai Business</h2>
+<p>Financement pour le développement commercial et acquisition de nouveaux clients.</p>
+<h2>Crédit Auto</h2>
+<p>Financement pour l'achat de véhicules professionnels.</p>
+<table>
+    <tr>
+        <th>Montant du prêt</th>
+        <th>Taux d'intérêt</th>
+        <th>Durée de remboursement</th>
+        <th>Montant total à rembourser</th>
+    </tr>
+    <tr><td>1.000.000 FCFA</td><td>110.000 FCFA</td><td>6 mois</td><td>1.110.000 FCFA</td></tr>
+    <tr><td>1.500.000 FCFA</td><td>165.000 FCFA</td><td>8 mois</td><td>1.665.000 FCFA</td></tr>
+    <tr><td>2.000.000 FCFA</td><td>220.000 FCFA</td><td>10 mois</td><td>2.220.000 FCFA</td></tr>
+    <tr><td>2.500.000 FCFA</td><td>275.000 FCFA</td><td>12 mois</td><td>2.775.000 FCFA</td></tr>
+    <tr><td>3.000.000 FCFA</td><td>330.000 FCFA</td><td>14 mois</td><td>3.330.000 FCFA</td></tr>
+</table>
+
+<!-- CREDIT PARTICULIER -->
+<h1>CREDIT PARTICULIER</h1>
+<p>Le crédit particulier est conçu pour répondre aux besoins personnels tels que prêt salarial, aménagement et petit commerce.</p>
+<h2>Prêt Salarial</h2>
+<p>Prêt pour les salariés afin de couvrir des dépenses urgentes ou projets personnels.</p>
+<h2>Prêt Aménagement</h2>
+<p>Prêt pour travaux ou amélioration de votre habitation ou commerce.</p>
+<h2>Prêt Petit Commerce</h2>
+<p>Prêt pour soutenir l'activité commerciale personnelle.</p>
+<table>
+    <tr>
+        <th>Montant du prêt</th>
+        <th>Taux d'intérêt</th>
+        <th>Durée de remboursement</th>
+        <th>Montant total à rembourser</th>
+    </tr>
+    <tr><td>50.000 FCFA</td><td>11.000 FCFA</td><td>3 mois</td><td>61.000 FCFA</td></tr>
+    <tr><td>200.000 FCFA</td><td>37.000 FCFA</td><td>5 mois</td><td>237.000 FCFA</td></tr>
+    <tr><td>500.000 FCFA</td><td>95.000 FCFA</td><td>8 mois</td><td>595.000 FCFA</td></tr>
+    <tr><td>750.000 FCFA</td><td>140.000 FCFA</td><td>10 mois</td><td>890.000 FCFA</td></tr>
+    <tr><td>1.000.000 FCFA</td><td>190.000 FCFA</td><td>12 mois</td><td>1.190.000 FCFA</td></tr>
+</table>
+
+<!-- CREDIT COOPERATIVE -->
+<h1>CREDIT COOPERATIVE</h1>
+<p>Crédit destiné aux coopératives pour financer l’élevage et l’agriculture.</p>
+<h2>Prêt Elevage</h2>
+<p>Financement pour le développement de l’élevage et infrastructures.</p>
+<h2>Prêt Agriculture</h2>
+<p>Financement pour les cultures et équipements agricoles.</p>
+<table>
+    <tr>
+        <th>Montant du prêt</th>
+        <th>Taux d'intérêt</th>
+        <th>Durée de remboursement</th>
+        <th>Montant total à rembourser</th>
+    </tr>
+    <tr><td>1.000.000 FCFA</td><td>65.000 FCFA</td><td>10 mois</td><td>1.065.000 FCFA</td></tr>
+    <tr><td>1.500.000 FCFA</td><td>97.500 FCFA</td><td>12 mois</td><td>1.597.500 FCFA</td></tr>
+    <tr><td>2.000.000 FCFA</td><td>130.000 FCFA</td><td>15 mois</td><td>2.130.000 FCFA</td></tr>
+    <tr><td>2.200.000 FCFA</td><td>143.000 FCFA</td><td>20 mois</td><td>2.343.000 FCFA</td></tr>
+    <tr><td>2.500.000 FCFA</td><td>147.000 FCFA</td><td>22 mois</td><td>2.647.000 FCFA</td></tr>
+</table>
+
+<!-- INVESTIR AVEC NOUS -->
+<h1>INVESTIR AVEC NOUS</h1>
+<p>Investissez dans le Forex et le trading avec des rendements rapides et fiables.</p>
+<table>
+    <tr>
+        <th>Montant à investir</th>
+        <th>Durée maximale</th>
+        <th>Gain minimal</th>
+    </tr>
+    <tr><td>20 $</td><td>7 jours</td><td>75 $</td></tr>
+    <tr><td>50 $</td><td>7 jours</td><td>100 $</td></tr>
+    <tr><td>100 $</td><td>7 jours</td><td>150 $</td></tr>
+    <tr><td>200 $</td><td>7 jours</td><td>300 $</td></tr>
+    <tr><td>500 $</td><td>7 jours</td><td>750 $</td></tr>
+</table>
+
+<!-- Stimulateur -->
+<div class="stimulateur">
+    <h2>Stimulateur de prêt et d’investissement</h2>
+    <p>Entrez le montant pour simuler le prêt ou l’investissement.</p>
+    <label>Montant prêt (FCFA) :</label>
+    <input type="number" id="montantPret" placeholder="Ex: 150000"><br><br>
+    <button onclick="simulerPret()" class="btn-green">Stimuler un prêt</button>
+    <label>Montant investissement ($) :</label>
+    <input type="number" id="montantInvest" placeholder="Ex: 50"><br><br>
+    <button onclick="simulerInvest()" class="btn-green">Stimuler un investissement</button>
+    <div id="resultat"></div>
+</div>
+
+<!-- Bouton pour page 3 -->
+<div style="text-align:center; margin:40px 0;">
+    <a href="contact.html" class="btn-action">Lancer ma procédure</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    Siège : Douala Bonapriso – WhatsApp : 672 717 004 – Email : creditdafrik@hotmail.com  
+    <br>
+    <a href="conditions.html">Nos conditions</a>
+</footer>
+
+<script>
+function simulerPret(){
+    const montant = parseInt(document.getElementById("montantPret").value);
+    let taux=0,duree=0;
+    if(montant>=50000 && montant<=65000){taux=11000; duree=3;}
+    else if(montant<=85000){taux=15000; duree=4;}
+    else if(montant<=200000){taux=27000; duree=5;}
+    else if(montant<=350000){taux=42000; duree=7;}
+    else if(montant<=500000){taux=65000; duree=8;}
+    else if(montant<=950000){taux=95000; duree=10;}
+    else if(montant<=1100000){taux=110000; duree=12;}
+    else if(montant<=1500000){taux=150000; duree=13;}
+    else if(montant<=2200000){taux=220000; duree=18;}
+    else if(montant<=3000000){taux=300000; duree=25;}
+    const total=montant+taux;
+    document.getElementById("resultat").innerHTML=
+        `<h3>Résultat simulation prêt</h3>
+        <table>
+        <tr><th>Montant</th><th>Taux d'intérêt</th><th>Durée (mois)</th><th>Total à rembourser</th></tr>
+        <tr><td>${montant.toLocaleString()} FCFA</td><td>${taux.toLocaleString()} FCFA</td><td>${duree}</td><td>${total.toLocaleString()} FCFA</td></tr>
+        </table>`;
+}
+function simulerInvest(){
+    const montant = parseInt(document.getElementById("montantInvest").value);
+    const gain = Math.max(75, Math.round(montant*1.5));
+    document.getElementById("resultat").innerHTML+=
+        `<h3>Résultat simulation investissement</h3>
+        <table>
+        <tr><th>Montant investi</th><th>Durée (jours)</th><th>Gain minimal</th></tr>
+        <tr><td>${montant}$</td><td>7</td><td>${gain}$</td></tr>
+        </table>`;
+}
+</script>
+
+</body>
+</html>

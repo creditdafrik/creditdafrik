@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREDIT D’AFRIK ET D’INVESTISSEMENT – Contact</title>
+<style>
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #d3d3d3; /* gris brillant */
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: white;
+    border-bottom: 2px solid #ddd;
+}
+header img { width: 80px; }
+header h2 { margin:0; font-size:18px; color:#1D3557;}
+.slogan { font-weight:bold; color:#2a9d8f; font-size:16px; text-align:right; }
+
+/* --- MENU HORIZONTAL --- */
+nav {
+    background-color: #1D3557;
+}
+nav ul { list-style:none; margin:0; padding:0; display:flex; justify-content:center; flex-wrap:wrap;}
+nav ul li { position: relative; }
+nav ul li a { display:block; padding:12px 20px; color:white; text-decoration:none; font-weight:bold;}
+nav ul li a:hover { background-color:#457B9D; border-radius:4px; }
+
+/* --- BANNIERE --- */
+.banner {
+    width:100%;
+    height:200px;
+    background-image:url('images/banner_contact.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+/* --- BOUTONS --- */
+.btn-action { background:#2ecc71; color:white; padding:10px 15px; border-radius:4px; text-decoration:none; font-weight:bold; display:inline-block; margin:10px 5px; text-align:center; cursor:pointer; }
+.btn-action:hover { background:#27ae60; }
+
+/* --- FORMULAIRES --- */
+form { width:90%; max-width:500px; margin:20px auto; padding:15px; background:#f2f2f2; border-radius:6px; display:none; }
+form input, form select { width:100%; padding:10px; margin:5px 0; font-size:16px; }
+form label { font-weight:bold; margin-top:10px; display:block; }
+form .submit-btn { background:#2a9d8f; color:white; border:none; cursor:pointer; padding:10px; margin-top:10px; width:100%; font-weight:bold; }
+form .submit-btn:hover { background:#1D3557; }
+
+/* --- NUMÉROS DE VERSEMENT --- */
+.versement-btn { background:#2ecc71; color:white; border:none; padding:10px; margin:5px 5px 15px 0; cursor:pointer; border-radius:4px; }
+.versement-btn:hover { background:#27ae60; }
+
+/* --- FOOTER --- */
+footer { background:#1D3557; color:white; padding:20px; text-align:center; font-size:14px; }
+
+/* --- RESPONSIVE --- */
+@media screen and (max-width:768px){
+header { flex-direction:column; text-align:center; }
+nav ul { flex-direction:column; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-zone">
+        <img src="images/logo.png" alt="Logo">
+        <h2>CREDIT D’AFRIK ET D’INVESTISSEMENT</h2>
+    </div>
+    <div class="slogan">Votre solution fiable de crédit et d'investissement</div>
+</header>
+
+<nav>
+<ul>
+    <li><a href="index.html">ACCUEIL</a></li>
+    <li><a href="services.html">SERVICES</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+</ul>
+</nav>
+
+<div class="banner"></div>
+
+<h1 style="text-align:center; margin-top:20px;">Remplir les conditions avant de lancer la procédure</h1>
+
+<div style="text-align:center;">
+<button class="btn-action" onclick="showForm('pret')">Lancer une procédure de prêt</button>
+<button class="btn-action" onclick="showForm('invest')">Lancer une procédure d’investissement</button>
+</div>
+
+<!-- --- FORMULAIRE PRÊT --- -->
+<form id="form-pret">
+    <h2>Procédure de Prêt</h2>
+    <label>Nom complet</label>
+    <input type="text" id="nomPret" required>
+
+    <label>Montant du prêt</label>
+    <input type="number" id="montantPret" required>
+
+    <label>Numéro de compte (Mobile ou Bancaire)</label>
+    <input type="text" id="comptePret" required>
+
+    <label>Situation matrimoniale</label>
+    <select id="situationPret">
+        <option value="">--Sélectionner--</option>
+        <option value="Célibataire">Célibataire</option>
+        <option value="Marié(e)">Marié(e)</option>
+        <option value="Divorcé(e)">Divorcé(e)</option>
+    </select>
+
+    <label>Adresse mail (facultatif)</label>
+    <input type="email" id="mailPret">
+
+    <label>Contact d'urgence</label>
+    <p>Veuillez effectuer le versement des frais d'ouverture du compte d'assurance prêt sur l'un des comptes ci-dessous :</p>
+    <button type="button" class="versement-btn">ORANGE 696359286 - YVES MAGLOIRE</button>
+    <button type="button" class="versement-btn">MTN 650784468 - JUSTE TCHITCHO</button>
+
+    <label>Pièce d'identité</label>
+    <input type="file" id="idPret" required>
+
+    <label>Capture du versement</label>
+    <input type="file" id="versementPret" required>
+
+    <button type="button" class="submit-btn" onclick="envoyerPret()">Valider et envoyer via WhatsApp</button>
+</form>
+
+<!-- --- FORMULAIRE INVESTISSEMENT --- -->
+<form id="form-invest">
+    <h2>Procédure d’Investissement</h2>
+    <label>Nom complet</label>
+    <input type="text" id="nomInvest" required>
+
+    <label>Montant à investir</label>
+    <input type="number" id="montantInvest" required>
+
+    <label>Numéro de compte mobile</label>
+    <input type="text" id="compteInvest" required>
+
+    <p>Veuillez effectuer le versement du montant à investir sur l'un des comptes ci-dessous :</p>
+    <button type="button" class="versement-btn">ORANGE 696359286 - YVES MAGLOIRE</button>
+    <button type="button" class="versement-btn">MTN 650784468 - JUSTE TCHITCHO</button>
+
+    <label>Pièce d'identité</label>
+    <input type="file" id="idInvest" required>
+
+    <label>Capture du versement</label>
+    <input type="file" id="versementInvest" required>
+
+    <button type="button" class="submit-btn" onclick="envoyerInvest()">Valider et envoyer via WhatsApp</button>
+</form>
+
+<footer>
+<p>&copy; 2020 CREDIT D’AFRIK ET D’INVESTISSEMENT - Tous droits réservés</p>
+</footer>
+
+<script>
+function showForm(type){
+    document.getElementById('form-pret').style.display = (type==='pret')?'block':'none';
+    document.getElementById('form-invest').style.display = (type==='invest')?'block':'none';
+}
+
+// --- ENVOI WHATSAPP ---
+function envoyerPret(){
+    let nom = document.getElementById('nomPret').value;
+    let montant = document.getElementById('montantPret').value;
+    let compte = document.getElementById('comptePret').value;
+    let situation = document.getElementById('situationPret').value;
+    let mail = document.getElementById('mailPret').value || "N/A";
+
+    let message = `Procédure Prêt\nNom: ${nom}\nMontant: ${montant} FCFA\nCompte: ${compte}\nSituation: ${situation}\nMail: ${mail}`;
+    window.open(`https://wa.me/237672717004?text=${encodeURIComponent(message)}`);
+}
+
+function envoyerInvest(){
+    let nom = document.getElementById('nomInvest').value;
+    let montant = document.getElementById('montantInvest').value;
+    let compte = document.getElementById('compteInvest').value;
+
+    let message = `Procédure Investissement\nNom: ${nom}\nMontant: ${montant} FCFA\nCompte: ${compte}`;
+    window.open(`https://wa.me/237672717004?text=${encodeURIComponent(message)}`);
+}
+</script>
+
+</body>
+</html>
